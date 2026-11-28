@@ -33,12 +33,11 @@ jobs:
           GITHUB_USERNAME: vipuldarji
         run: python scripts/generate_trophies.py
 
-      - name: 📤 Deploy SVG to output branch
-        uses: crazy-max/ghaction-github-pages@v4
+      - name: 📤 Commit SVG back to main branch
+        uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          target_branch: output
-          build_dir: dist
-          keep_history: true
-          jekyll: false
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          commit_message: "🏆 Auto-update: Refresh trophies.svg [skip ci]"
+          file_pattern: dist/trophies.svg
+          commit_user_name: "github-actions[bot]"
+          commit_user_email: "github-actions[bot]@users.noreply.github.com"
+          commit_author: "github-actions[bot] <github-actions[bot]@users.noreply.github.com>"

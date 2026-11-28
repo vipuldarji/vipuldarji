@@ -105,7 +105,7 @@ const vipulDarji = {
 <div align="center">
 
 <!-- Trophies: auto-generated daily by GitHub Actions → stored in this repo -->
-<img src="https://raw.githubusercontent.com/vipuldarji/vipuldarji/output/trophies.svg" alt="GitHub Trophies" onerror="this.style.display='none'" />
+<img src="https://raw.githubusercontent.com/vipuldarji/vipuldarji/main/dist/trophies.svg" alt="GitHub Trophies" />
 
 </div>
 
