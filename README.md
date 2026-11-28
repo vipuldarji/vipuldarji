@@ -104,7 +104,8 @@ const vipulDarji = {
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=vipuldarji&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies" />
+<!-- Trophies: auto-generated daily by GitHub Actions → stored in this repo -->
+<img src="https://raw.githubusercontent.com/vipuldarji/vipuldarji/output/trophies.svg" alt="GitHub Trophies" onerror="this.style.display='none'" />
 
 </div>
 
