@@ -11,28 +11,44 @@ import json
 
 GITHUB_USERNAME = os.environ.get("GITHUB_USERNAME", "vipuldarji")
 GITHUB_TOKEN    = os.environ.get("GITHUB_TOKEN", "")
-HEADERS = {"Authorization": f"token {GITHUB_TOKEN}", "Accept": "application/vnd.github.v3+json"} if GITHUB_TOKEN else {}
+HEADERS = {
+    "Authorization": f"token {GITHUB_TOKEN}",
+    "Accept": "application/vnd.github.v3+json",
+} if GITHUB_TOKEN else {}
 
 os.makedirs("dist", exist_ok=True)
 
 
 def fetch_user():
-    r = requests.get(f"https://api.github.com/users/{GITHUB_USERNAME}", headers=HEADERS, timeout=10)
+    """Fetch authenticated user data — includes private counts when PAT is set."""
+    # /user returns private repo count etc. when using PAT; /users/:name is public only
+    url = "https://api.github.com/user" if GITHUB_TOKEN else f"https://api.github.com/users/{GITHUB_USERNAME}"
+    r   = requests.get(url, headers=HEADERS, timeout=10)
     return r.json() if r.ok else {}
 
 
 def fetch_repos():
+    """Fetch ALL repos (public + private) using PAT with repo scope, or public only."""
     repos, page = [], 1
+    per_page    = 100
+    # /user/repos with affiliation=owner returns private repos when PAT has repo scope
+    endpoint = "https://api.github.com/user/repos" if GITHUB_TOKEN else f"https://api.github.com/users/{GITHUB_USERNAME}/repos"
     while True:
         r = requests.get(
-            f"https://api.github.com/users/{GITHUB_USERNAME}/repos?per_page=100&page={page}",
+            f"{endpoint}?per_page={per_page}&page={page}&affiliation=owner",
             headers=HEADERS, timeout=10
         )
-        if not r.ok: break
+        if not r.ok:
+            # fallback to public repos endpoint
+            r = requests.get(
+                f"https://api.github.com/users/{GITHUB_USERNAME}/repos?per_page={per_page}&page={page}",
+                headers=HEADERS, timeout=10
+            )
+            if not r.ok: break
         data = r.json()
         if not data: break
         repos.extend(data)
-        if len(data) < 100: break
+        if len(data) < per_page: break
         page += 1
     return repos
 
