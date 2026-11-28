@@ -104,7 +104,7 @@ const vipulDarji = {
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=vipuldarji&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1)](https://github.com/ryo-ma/github-profile-trophy)
+<img src="https://github-profile-trophy.vercel.app/?username=vipuldarji&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies" />
 
 </div>
 
@@ -146,7 +146,7 @@ const vipulDarji = {
 
 <div align="center">
 
-[![Vipul's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vipuldarji&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&area_color=00D9FF&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+![Vipul's Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vipuldarji&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&area_color=00D9FF&hide_border=true&theme=react-dark)
 
 </div>
 
