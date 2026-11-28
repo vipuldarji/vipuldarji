@@ -7,13 +7,13 @@
   <text x="275" y="66" font-size="13" font-weight="700" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif">0</text>
   <text x="25" y="92" font-size="13" fill="#00D9FF" font-family="Segoe UI, Ubuntu, sans-serif">🔄</text>
   <text x="48" y="92" font-size="13" font-weight="600" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">Total Commits (All-Time):</text>
-  <text x="275" y="92" font-size="13" font-weight="700" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif">496</text>
+  <text x="275" y="92" font-size="13" font-weight="700" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif">480</text>
   <text x="25" y="118" font-size="13" fill="#00D9FF" font-family="Segoe UI, Ubuntu, sans-serif">📦</text>
   <text x="48" y="118" font-size="13" font-weight="600" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">Total Repos (13 Private):</text>
   <text x="275" y="118" font-size="13" font-weight="700" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif">22</text>
   <text x="25" y="144" font-size="13" fill="#00D9FF" font-family="Segoe UI, Ubuntu, sans-serif">🔀</text>
   <text x="48" y="144" font-size="13" font-weight="600" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">Total PRs:</text>
-  <text x="275" y="144" font-size="13" font-weight="700" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif">0</text>
+  <text x="275" y="144" font-size="13" font-weight="700" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif">3</text>
   <text x="25" y="170" font-size="13" fill="#00D9FF" font-family="Segoe UI, Ubuntu, sans-serif">🐛</text>
   <text x="48" y="170" font-size="13" font-weight="600" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">Total Issues:</text>
   <text x="275" y="170" font-size="13" font-weight="700" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif">0</text>
