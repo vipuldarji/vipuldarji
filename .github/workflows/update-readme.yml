@@ -1,14 +1,20 @@
-name: 🤖 Auto-Update Dynamic README
+name: 🤖 Auto-Update Dynamic README & Analytics
 
 on:
   schedule:
-    # Runs every day at midnight UTC
-    - cron: "0 0 * * *"
+    # Runs every 6 hours so new commits, repos & stars stay fresh automatically
+    - cron: "0 */6 * * *"
+  push:
+    branches: [main]
+    paths-ignore:
+      - "dist/**"
+      - "README.md"
   workflow_dispatch: # Allow manual trigger from the Actions tab
 
 jobs:
   update-readme:
-    name: Refresh Dynamic README Content
+    name: Refresh README, Analytics & Trophies
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -17,7 +23,6 @@ jobs:
       - name: 📥 Checkout Repository
         uses: actions/checkout@v4
         with:
-          # GH_PAT gives access to private repos; falls back to GITHUB_TOKEN
           token: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
 
       - name: 🐍 Set up Python
@@ -28,17 +33,29 @@ jobs:
       - name: 📦 Install Dependencies
         run: pip install requests python-dateutil
 
-      - name: 🔄 Run README Updater Script
+      - name: 🔄 Update README Dynamic Section
         env:
           GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: vipuldarji
         run: python scripts/update_readme.py
 
+      - name: 📊 Generate Private-Aware Stats & Languages SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: vipuldarji
+        run: python scripts/generate_analytics.py
+
+      - name: 🏆 Generate Private-Aware Trophies SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: vipuldarji
+        run: python scripts/generate_trophies.py
+
       - name: 📤 Commit & Push Changes
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "🤖 Auto-update: Refresh dynamic README stats [skip ci]"
-          file_pattern: README.md
+          commit_message: "🤖 Auto-update: Refresh dynamic README, analytics & trophies [skip ci]"
+          file_pattern: README.md dist/*.svg
           commit_user_name: "github-actions[bot]"
           commit_user_email: "github-actions[bot]@users.noreply.github.com"
           commit_author: "github-actions[bot] <github-actions[bot]@users.noreply.github.com>"

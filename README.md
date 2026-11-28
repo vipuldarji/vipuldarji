@@ -91,8 +91,8 @@ const vipulDarji = {
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=vipuldarji&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vipuldarji&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
+<img height="185em" src="https://raw.githubusercontent.com/vipuldarji/vipuldarji/main/dist/stats.svg" alt="Vipul Darji's GitHub Stats" />
+<img height="185em" src="https://raw.githubusercontent.com/vipuldarji/vipuldarji/main/dist/langs.svg" alt="Most Used Languages" />
 
 </div>
 
@@ -157,7 +157,7 @@ const vipulDarji = {
 <!-- This section is auto-updated by GitHub Actions every day at midnight UTC -->
 
 ## 🤖 Auto-Updated Stats
-> 🕐 Last refreshed: **2026-11-28 06:27 UTC** via GitHub Actions
+> 🕐 Last refreshed: **2026-11-28 06:32 UTC** via GitHub Actions
 
 <div align="center">
 

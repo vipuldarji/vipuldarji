@@ -71,8 +71,7 @@ def compute_trophies(user, repos):
     total_stars   = sum(r.get("stargazers_count", 0) for r in repos)
     total_forks   = sum(r.get("forks_count", 0) for r in repos)
     followers     = user.get("followers", 0)
-    public_repos  = user.get("public_repos", 0)
-    total_commits = user.get("total_private_repos", 0)  # approximation
+    total_repos   = len(repos) or user.get("public_repos", 0)
 
     trophies = [
         {
@@ -97,19 +96,19 @@ def compute_trophies(user, repos):
         {
             "title": "Repos",
             "icon": "📦",
-            "value": public_repos,
+            "value": total_repos,
             "thresholds": [80, 50, 30, 20, 15, 10, 5, 0],
         },
         {
             "title": "Experience",
             "icon": "💼",
-            "value": public_repos + followers,  # composite growth metric
+            "value": total_repos + followers,  # composite growth metric
             "thresholds": [200, 100, 50, 25, 15, 10, 5, 0],
         },
         {
             "title": "Profile",
             "icon": "🌟",
-            "value": followers + total_stars + public_repos,
+            "value": followers + total_stars + total_repos,
             "thresholds": [300, 150, 75, 30, 15, 10, 5, 0],
         },
     ]

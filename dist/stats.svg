@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="205" viewBox="0 0 467 205">
+  <rect x="0.5" y="0.5" rx="6" width="466" height="204" fill="#0D1117" stroke="#1f2937"/>
+  <text x="25" y="34" font-size="17" font-weight="700" fill="#00D9FF" font-family="Segoe UI, Ubuntu, sans-serif">Vipul Darji's GitHub Stats</text>
+  
+  <text x="25" y="66" font-size="13" fill="#00D9FF" font-family="Segoe UI, Ubuntu, sans-serif">⭐</text>
+  <text x="48" y="66" font-size="13" font-weight="600" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">Total Stars Earned:</text>
+  <text x="275" y="66" font-size="13" font-weight="700" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif">0</text>
+  <text x="25" y="92" font-size="13" fill="#00D9FF" font-family="Segoe UI, Ubuntu, sans-serif">🔄</text>
+  <text x="48" y="92" font-size="13" font-weight="600" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">Total Commits (All-Time):</text>
+  <text x="275" y="92" font-size="13" font-weight="700" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif">496</text>
+  <text x="25" y="118" font-size="13" fill="#00D9FF" font-family="Segoe UI, Ubuntu, sans-serif">📦</text>
+  <text x="48" y="118" font-size="13" font-weight="600" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">Total Repos (13 Private):</text>
+  <text x="275" y="118" font-size="13" font-weight="700" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif">22</text>
+  <text x="25" y="144" font-size="13" fill="#00D9FF" font-family="Segoe UI, Ubuntu, sans-serif">🔀</text>
+  <text x="48" y="144" font-size="13" font-weight="600" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">Total PRs:</text>
+  <text x="275" y="144" font-size="13" font-weight="700" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif">0</text>
+  <text x="25" y="170" font-size="13" fill="#00D9FF" font-family="Segoe UI, Ubuntu, sans-serif">🐛</text>
+  <text x="48" y="170" font-size="13" font-weight="600" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">Total Issues:</text>
+  <text x="275" y="170" font-size="13" font-weight="700" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif">0</text>
+  <g transform="translate(382, 112)">
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#1f2937" stroke-width="6"/>
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#00D9FF" stroke-width="6"
+            stroke-dasharray="251.33" stroke-dashoffset="50.27"
+            stroke-linecap="round" transform="rotate(-90)"/>
+    <text x="0" y="7" font-size="24" font-weight="800" text-anchor="middle" fill="#00D9FF" font-family="Segoe UI, Ubuntu, sans-serif">A</text>
+  </g>
+</svg>
