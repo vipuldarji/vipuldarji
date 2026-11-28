@@ -63,37 +63,38 @@ def compute_trophies(user, repos):
             "title": "Stars",
             "icon": "⭐",
             "value": total_stars,
-            "thresholds": [1500, 700, 300, 100, 50, 10, 1, 0],
+            # SSS, SS, S, AAA, AA, A, B, C
+            "thresholds": [500, 200, 100, 50, 20, 5, 1, 0],
         },
         {
             "title": "Followers",
             "icon": "👥",
             "value": followers,
-            "thresholds": [1000, 400, 100, 50, 20, 10, 1, 0],
+            "thresholds": [500, 200, 100, 50, 20, 10, 2, 0],
         },
         {
             "title": "Forks",
             "icon": "🍴",
             "value": total_forks,
-            "thresholds": [800, 300, 100, 50, 20, 5, 1, 0],
+            "thresholds": [300, 100, 50, 20, 10, 5, 1, 0],
         },
         {
             "title": "Repos",
             "icon": "📦",
             "value": public_repos,
-            "thresholds": [100, 50, 30, 15, 10, 5, 1, 0],
+            "thresholds": [80, 50, 30, 20, 15, 10, 5, 0],
         },
         {
-            "title": "Issues",
-            "icon": "🐛",
-            "value": 0,
-            "thresholds": [2000, 1000, 500, 100, 50, 10, 1, 0],
+            "title": "Experience",
+            "icon": "💼",
+            "value": public_repos + followers,  # composite growth metric
+            "thresholds": [200, 100, 50, 25, 15, 10, 5, 0],
         },
         {
-            "title": "PRs",
-            "icon": "🔀",
-            "value": 0,
-            "thresholds": [2000, 1000, 500, 100, 50, 10, 1, 0],
+            "title": "Profile",
+            "icon": "🌟",
+            "value": followers + total_stars + public_repos,
+            "thresholds": [300, 150, 75, 30, 15, 10, 5, 0],
         },
     ]
 

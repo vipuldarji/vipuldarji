@@ -39,35 +39,35 @@
 
   <!-- Repos Trophy -->
   <rect x="16" y="212" width="180" height="130" rx="12" ry="12"
-        fill="#161B22" stroke="#00ff41" stroke-width="1.5" opacity="0.9"/>
+        fill="#161B22" stroke="#6DB33F" stroke-width="1.5" opacity="0.9"/>
   <text x="106" y="244" font-size="28" text-anchor="middle">📦</text>
   <text x="106" y="270" font-size="11" text-anchor="middle"
         fill="#8B949E" font-family="Segoe UI,sans-serif">Repos</text>
   <text x="106" y="294" font-size="22" font-weight="bold"
-        text-anchor="middle" fill="#00ff41" font-family="Segoe UI,sans-serif">A</text>
+        text-anchor="middle" fill="#6DB33F" font-family="Segoe UI,sans-serif">B</text>
   <text x="106" y="314" font-size="11" text-anchor="middle"
         fill="#8B949E" font-family="Segoe UI,sans-serif">9</text>
 
-  <!-- Issues Trophy -->
+  <!-- Experience Trophy -->
   <rect x="212" y="212" width="180" height="130" rx="12" ry="12"
-        fill="#161B22" stroke="#888888" stroke-width="1.5" opacity="0.9"/>
-  <text x="302" y="244" font-size="28" text-anchor="middle">🐛</text>
+        fill="#161B22" stroke="#00ff41" stroke-width="1.5" opacity="0.9"/>
+  <text x="302" y="244" font-size="28" text-anchor="middle">💼</text>
   <text x="302" y="270" font-size="11" text-anchor="middle"
-        fill="#8B949E" font-family="Segoe UI,sans-serif">Issues</text>
+        fill="#8B949E" font-family="Segoe UI,sans-serif">Experience</text>
   <text x="302" y="294" font-size="22" font-weight="bold"
-        text-anchor="middle" fill="#888888" font-family="Segoe UI,sans-serif">C</text>
+        text-anchor="middle" fill="#00ff41" font-family="Segoe UI,sans-serif">A</text>
   <text x="302" y="314" font-size="11" text-anchor="middle"
-        fill="#8B949E" font-family="Segoe UI,sans-serif">0</text>
+        fill="#8B949E" font-family="Segoe UI,sans-serif">11</text>
 
-  <!-- PRs Trophy -->
+  <!-- Profile Trophy -->
   <rect x="408" y="212" width="180" height="130" rx="12" ry="12"
-        fill="#161B22" stroke="#888888" stroke-width="1.5" opacity="0.9"/>
-  <text x="498" y="244" font-size="28" text-anchor="middle">🔀</text>
+        fill="#161B22" stroke="#00ff41" stroke-width="1.5" opacity="0.9"/>
+  <text x="498" y="244" font-size="28" text-anchor="middle">🌟</text>
   <text x="498" y="270" font-size="11" text-anchor="middle"
-        fill="#8B949E" font-family="Segoe UI,sans-serif">PRs</text>
+        fill="#8B949E" font-family="Segoe UI,sans-serif">Profile</text>
   <text x="498" y="294" font-size="22" font-weight="bold"
-        text-anchor="middle" fill="#888888" font-family="Segoe UI,sans-serif">C</text>
+        text-anchor="middle" fill="#00ff41" font-family="Segoe UI,sans-serif">A</text>
   <text x="498" y="314" font-size="11" text-anchor="middle"
-        fill="#8B949E" font-family="Segoe UI,sans-serif">0</text>
+        fill="#8B949E" font-family="Segoe UI,sans-serif">11</text>
 
 </svg>
