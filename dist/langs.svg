@@ -7,17 +7,17 @@
   <rect x="0.5" y="0.5" rx="6" width="359" height="204" fill="#0D1117" stroke="#1f2937"/>
   <text x="25" y="34" font-size="17" font-weight="700" fill="#00D9FF" font-family="Segoe UI, Ubuntu, sans-serif">Most Used Languages</text>
   <g clip-path="url(#bar-clip)">
-    <rect x="25.00" y="54" width="238.20" height="8" fill="#3178c6"/><rect x="263.20" y="54" width="45.94" height="8" fill="#f1e05a"/><rect x="309.14" y="54" width="12.39" height="8" fill="#e34c26"/><rect x="321.53" y="54" width="3.89" height="8" fill="#663399"/><rect x="325.42" y="54" width="3.85" height="8" fill="#89e051"/><rect x="329.27" y="54" width="2.40" height="8" fill="#a86454"/><rect x="331.67" y="54" width="1.68" height="8" fill="#b07219"/><rect x="333.35" y="54" width="1.65" height="8" fill="#3572A5"/>
+    <rect x="25.00" y="54" width="238.34" height="8" fill="#3178c6"/><rect x="263.34" y="54" width="45.85" height="8" fill="#f1e05a"/><rect x="309.19" y="54" width="12.36" height="8" fill="#e34c26"/><rect x="321.55" y="54" width="3.89" height="8" fill="#663399"/><rect x="325.44" y="54" width="3.84" height="8" fill="#89e051"/><rect x="329.29" y="54" width="2.39" height="8" fill="#a86454"/><rect x="331.68" y="54" width="1.68" height="8" fill="#b07219"/><rect x="333.36" y="54" width="1.64" height="8" fill="#3572A5"/>
   </g>
   
   <circle cx="30" cy="84" r="5" fill="#3178c6"/>
-  <text x="41" y="88" font-size="12" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">TypeScript <tspan fill="#ffffff" font-weight="600">76.84%</tspan></text>
+  <text x="41" y="88" font-size="12" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">TypeScript <tspan fill="#ffffff" font-weight="600">76.89%</tspan></text>
   <circle cx="195" cy="84" r="5" fill="#f1e05a"/>
-  <text x="206" y="88" font-size="12" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">JavaScript <tspan fill="#ffffff" font-weight="600">14.82%</tspan></text>
+  <text x="206" y="88" font-size="12" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">JavaScript <tspan fill="#ffffff" font-weight="600">14.79%</tspan></text>
   <circle cx="30" cy="109" r="5" fill="#e34c26"/>
-  <text x="41" y="113" font-size="12" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">HTML <tspan fill="#ffffff" font-weight="600">4.00%</tspan></text>
+  <text x="41" y="113" font-size="12" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">HTML <tspan fill="#ffffff" font-weight="600">3.99%</tspan></text>
   <circle cx="195" cy="109" r="5" fill="#663399"/>
-  <text x="206" y="113" font-size="12" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">CSS <tspan fill="#ffffff" font-weight="600">1.26%</tspan></text>
+  <text x="206" y="113" font-size="12" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">CSS <tspan fill="#ffffff" font-weight="600">1.25%</tspan></text>
   <circle cx="30" cy="134" r="5" fill="#89e051"/>
   <text x="41" y="138" font-size="12" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif">Shell <tspan fill="#ffffff" font-weight="600">1.24%</tspan></text>
   <circle cx="195" cy="134" r="5" fill="#a86454"/>
